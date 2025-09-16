@@ -1,0 +1,5 @@
+{
+  "name": "AI Figurine Generator",
+  "description": "Upload an image of a character and transform it into a stunning, realistic 1/7 scale collectible figurine placed in a detailed desk environment.",
+  "requestFramePermissions": []
+}
